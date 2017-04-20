@@ -10,6 +10,19 @@ WinMQTT consist of tree main components;
 <tr><td>WinMQTTHub.Service</td><td>WinMQTTHub service application. Acts as a simple windows service wrapper for ** Hub ** class.</td></tr>
 </table>
 
+#### System
+
+<table><tr>
+  <th>Topic:</th><td> /winmqtthub/system/online </td>
+  <th>QoS:</th><td> 2 </td>
+  <th>Persistent:</th><td> yes </td>
+</tr><tr>
+  <th>Payload:</th><td colspan="5"> state:boolean </td>
+</tr><tr><td colspan="6">
+  True when WinMQTTHub is running, false otherwise.
+</td></tr></table>
+
+### Addons
 All WinMQTT functionality provided by addon libraries. WinMQTT comes with following predefined libraries;
 * [Desktop Things](https://github.com/fatihboy/WinMQTTHub/wiki/Desktop-Things)
 * [System Things](https://github.com/fatihboy/WinMQTTHub/wiki/System-Things)
