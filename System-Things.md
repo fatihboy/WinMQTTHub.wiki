@@ -5,7 +5,7 @@ WinMQTTHub comes with predefined things targetting System functionallity. Does n
 #### Shutdown
 
 <table><tr>
-  <th>Topic:</th><td> winmqtthub/system/commands/shutdown </td>
+  <th>Topic:</th><td> /winmqtthub/system/commands/shutdown </td>
 </tr><tr>
   <th>Payload:</th><td>-</td>
 </tr><tr><td colspan="2">
@@ -15,7 +15,7 @@ WinMQTTHub comes with predefined things targetting System functionallity. Does n
 #### Reboot
 
 <table><tr>
-  <th>Topic:</th><td> winmqtthub/system/commands/reboot </td>
+  <th>Topic:</th><td> /winmqtthub/system/commands/reboot </td>
 </tr><tr>
   <th>Payload:</th><td>-</td>
 </tr><tr><td colspan="2">
@@ -25,7 +25,7 @@ WinMQTTHub comes with predefined things targetting System functionallity. Does n
 #### Run
 
 <table><tr>
-  <th>Topic:</th><td> winmqtthub/system/commands/run </td>
+  <th>Topic:</th><td> /winmqtthub/system/commands/run </td>
 </tr><tr>
   <th>Payload:</th><td>Command:string, Argument:string, WorkingDirectory:string</td>
 </tr><tr><td colspan="2">
