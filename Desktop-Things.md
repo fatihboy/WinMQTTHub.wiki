@@ -19,7 +19,7 @@ WinMQTTHub comes with predefined things targetting desktop functionallity. Requi
 </tr><tr>
   <th>Payload:</th><td>Command:string, Argument:string, WorkingDirectory:string</td>
 </tr><tr><td colspan="2">
-  Runs given command
+  Runs given command, interactive
 </td></tr></table>
 
 #### SendKey
