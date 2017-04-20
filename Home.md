@@ -10,6 +10,8 @@ WinMQTT consist of tree main components;
 <tr><td>WinMQTTHub.Service</td><td>WinMQTTHub service application. Acts as a simple windows service wrapper for ** Hub ** class.</td></tr>
 </table>
 
+Sends following message with json payload during start up and shutdown phases;
+
 #### System
 
 <table><tr>
