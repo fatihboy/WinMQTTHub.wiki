@@ -1,6 +1,6 @@
-# DesktopThings
+# WinMQTTHub.DesktopThings Library
 
-WinMQTTHub comes with predefined things targetting desktop functionallity.
+WinMQTTHub comes with predefined things targetting desktop functionallity. Requires user interactive environment. Can be used with WinMQTTHub.App desktop application.
 
 #### Open
 
