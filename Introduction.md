@@ -1,6 +1,6 @@
 # WinMQTTHub 
 
-Enterprisecoding WinMQTTHub is an application/service/library which allows you to remotely control your Windows system over MQTT.
+Enterprisecoding WinMQTTHub is an application/windows service/library which allows you to remotely control your Windows system over MQTT.
 
 WinMQTT consist of tree main components;
 <table>
@@ -10,9 +10,10 @@ WinMQTT consist of tree main components;
 <tr><td>WinMQTTHub.Service</td><td>WinMQTTHub service application. Acts as a simple windows service wrapper for ** Hub ** class.</td></tr>
 </table>
 
-Sends following message with json payload during start up and shutdown phases;
 
-#### System
+### System status
+
+**Hub** class Sends following message with **JSON** payload during start up and shutdown phases;
 
 <table><tr>
   <th>Topic:</th><td> /winmqtthub/system/online </td>
@@ -25,6 +26,11 @@ Sends following message with json payload during start up and shutdown phases;
 </td></tr></table>
 
 ### Addons
-All WinMQTT functionality provided by addon libraries. WinMQTT comes with following predefined libraries;
+
+All WinMQTTHub functionality provided through addon libraries. WinMQTT comes with following predefined libraries;
 * [Desktop Things](https://github.com/fatihboy/WinMQTTHub/wiki/Desktop-Things)
 * [System Things](https://github.com/fatihboy/WinMQTTHub/wiki/System-Things)
+
+### Extensibility
+
+WinMQTTHub has build in addon support. Details on extensibility can be found on [wiki page](https://github.com/fatihboy/WinMQTTHub/wiki/Extensibility). Please feel free to contribute with your own addons.
